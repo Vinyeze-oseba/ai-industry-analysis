@@ -1,0 +1,126 @@
+"company_name","country","founded_year","sector","ai_product_category","annual_revenue_usd","funding_raised_usd","num_employees","ai_employees_pct","job_postings_ai_roles","avg_salary_ai_engineer_usd","avg_salary_data_scientist_usd","primary_cloud_platform","model_type","has_open_source_model","enterprise_customers","consumer_users_millions","yoy_revenue_growth_pct","profitable","ebitda_margin_pct","year_reported"
+"Anthropic","United States",2021,"Generative AI","LLM / Chatbot","200000000","7300000000",500,95,210,210000,185000,"AWS","Transformer","No",500,"10","400","No","-220",2023
+"Mistral AI","France",2023,"Generative AI","LLM / Chatbot","30000000","1050000000",200,97,88,175000,155000,"AWS","Transformer","Yes",300,"5",NULL,"No","-180",2023
+"Cohere","Canada",2019,"Generative AI","Enterprise NLP","35000000","445000000",400,90,120,185000,162000,"AWS","Transformer","No",1000,"2","120","No","-95",2023
+"Stability AI","United Kingdom",2020,"Generative AI","Image Generation","45000000","101000000",150,85,55,155000,138000,"AWS","Diffusion","Yes",800,"50","80","No","-300",2023
+"Hugging Face","United States",2016,"AI Tools / Platform","Model Hub / MLOps","70000000","395000000",350,93,95,178000,160000,"AWS","Multiple","Yes",50000,"15","200","No","-40",2023
+"Scale AI","United States",2016,"AI Infrastructure","Data Labeling","750000000","1500000000",1000,60,180,165000,148000,"AWS","N/A","No",500,NULL,"45","No","-10",2023
+"C3.ai","United States",2009,"Enterprise AI","AI Applications","278000000","0",800,80,150,160000,142000,"AWS","Multiple","No",300,NULL,"-6","No","-48",2023
+"Palantir","United States",2003,"Enterprise AI","Data Analytics / AI","2228000000","0",3500,65,220,185000,168000,"AWS","Multiple","No",400,NULL,"17","Yes","16",2023
+"Databricks","United States",2013,"AI Infrastructure","Data + AI Platform","1600000000","3500000000",6000,70,480,195000,172000,"Multiple","Multiple","Yes",9000,NULL,"50","No","-5",2023
+"Snowflake","United States",2012,"AI Infrastructure","Cloud Data + AI","2807000000","0",7000,60,520,190000,165000,"AWS","Multiple","No",8900,NULL,"36","No","-4",2023
+"Nvidia","United States",1993,"AI Hardware","GPU / AI Chips","44870000000","0",26196,40,1200,220000,195000,NULL,NULL,"No",50000,NULL,"122","Yes","55",2023
+"AMD","United States",1969,"AI Hardware","GPU / AI Chips","22680000000","0",25000,35,800,195000,172000,NULL,NULL,"No",40000,NULL,"4","Yes","18",2023
+"Microsoft","United States",1975,"Big Tech / AI","AI Platform + Cloud","211915000000","0",221000,30,5000,195000,170000,"Azure","Multiple","Yes",500000,NULL,"17","Yes","43",2023
+"Google","United States",1998,"Big Tech / AI","AI Platform + Cloud","307394000000","0",182000,35,6000,210000,185000,"GCP","Transformer","Yes",600000,NULL,"9","Yes","28",2023
+"Amazon","United States",1994,"Big Tech / AI","AI Platform + Cloud","554028000000","0",1525000,20,4000,185000,162000,"AWS","Multiple","Yes",1000000,NULL,"13","Yes","9",2023
+"Meta","United States",2004,"Big Tech / AI","AI Research + Apps","134902000000","0",86482,40,3500,220000,195000,"Internal","Transformer","Yes",200000,"3900","16","Yes","38",2023
+"Apple","United States",1976,"Big Tech / AI","On-device AI","394328000000","0",164000,25,2000,205000,180000,"Internal","Multiple","No",900000,NULL,"3","Yes","33",2023
+"SambaNova Systems","United States",2017,"AI Hardware","AI Chips","100000000","1100000000",500,90,140,195000,175000,NULL,NULL,"No",200,NULL,"120","No","-60",2023
+"Cerebras Systems","United States",2016,"AI Hardware","AI Chips","78000000","720000000",400,92,110,198000,178000,NULL,NULL,"No",100,NULL,"95","No","-85",2023
+"Groq","United States",2016,"AI Hardware","AI Inference Chips","50000000","640000000",350,95,100,195000,175000,NULL,NULL,"No",80,NULL,"200","No","-120",2023
+"Writer","United States",2020,"Generative AI","Enterprise Writing AI","50000000","200000000",300,88,90,180000,160000,"AWS","Transformer","No",700,NULL,"300","No","-70",2023
+"Jasper","United States",2021,"Generative AI","AI Content Creation","80000000","131000000",500,80,95,165000,145000,"AWS","Transformer","No",100000,NULL,"-20","No","-55",2023
+"Copy.ai","United States",2020,"Generative AI","AI Content Creation","20000000","13800000",150,82,40,155000,135000,"AWS","Transformer","No",5000,"2","60","No","-30",2023
+"Runway","United States",2018,"Generative AI","Video Generation AI","50000000","236000000",200,90,65,175000,155000,"AWS","Diffusion","No",500,"1","400","No","-90",2023
+"Synthesia","United Kingdom",2017,"Generative AI","Video / Avatar AI","50000000","156800000",350,85,80,165000,145000,"AWS","Diffusion","No",50000,NULL,"100","No","-45",2023
+"ElevenLabs","United States",2022,"Generative AI","Voice / Audio AI","80000000","180000000",200,92,75,175000,158000,"AWS","Transformer","No",1000000,"5","800","No","-30",2023
+"Perplexity AI","United States",2022,"Generative AI","AI Search","35000000","165000000",100,96,60,195000,175000,"AWS","Transformer","No",NULL,"50",NULL,"No","-150",2023
+"Character AI","United States",2021,"Generative AI","LLM / Chatbot","40000000","150000000",160,94,55,185000,165000,"GCP","Transformer","No",NULL,"20","300","No","-200",2023
+"Inflection AI","United States",2022,"Generative AI","LLM / Chatbot","10000000","1525000000",200,97,50,200000,180000,"Azure","Transformer","No",NULL,"1",NULL,"No","-500",2023
+"Adept AI","United States",2022,"Generative AI","AI Agents","15000000","415000000",100,98,40,205000,185000,"AWS","Transformer","No",50,NULL,NULL,"No","-400",2023
+"Imbue","United States",2021,"AI Research","AI Reasoning","5000000","220000000",70,99,25,210000,190000,"AWS","Transformer","No",10,NULL,NULL,"No","-600",2023
+"Midjourney","United States",2021,"Generative AI","Image Generation","200000000","0",40,95,30,180000,160000,"Internal","Diffusion","No",NULL,"15","300","Yes","60",2023
+"Together AI","United States",2022,"AI Infrastructure","AI Cloud / Inference","30000000","102500000",120,95,50,185000,165000,"Internal","Multiple","No",5000,NULL,NULL,"No","-80",2023
+"Modal","United States",2021,"AI Infrastructure","AI Cloud / Compute","20000000","67000000",80,96,35,188000,168000,"Internal",NULL,"No",3000,NULL,NULL,"No","-60",2023
+"Weights & Biases","United States",2017,"AI Tools / Platform","MLOps / Experiment Tracking","100000000","250000000",500,88,130,178000,158000,"AWS",NULL,"No",500000,NULL,"60","No","-20",2023
+"Labelbox","United States",2018,"AI Infrastructure","Data Labeling / MLOps","60000000","188000000",400,80,90,165000,148000,"GCP",NULL,"No",2000,NULL,"40","No","-35",2023
+"Snorkel AI","United States",2019,"AI Infrastructure","Data Labeling / MLOps","40000000","135000000",200,90,70,172000,155000,"AWS",NULL,"No",500,NULL,"60","No","-50",2023
+"Deepgram","United States",2015,"AI Tools / Platform","Speech Recognition AI","30000000","86000000",250,88,65,168000,150000,"GCP","Transformer","No",20000,NULL,"90","No","-40",2023
+"DataRobot","United States",2012,"AI Infrastructure","AutoML Platform","300000000","1000000000",1200,75,200,170000,152000,"AWS","Multiple","No",1500,NULL,"15","No","-25",2023
+"UiPath","United States",2005,"Enterprise AI","RPA / Process AI","1308000000","0",4200,55,310,158000,140000,"AWS","Multiple","No",10000,NULL,"19","No","-8",2023
+"AssemblyAI","United States",2017,"AI Tools / Platform","Speech Recognition AI","25000000","63000000",180,90,55,165000,148000,"AWS","Transformer","No",10000,NULL,"80","No","-35",2023
+"Instabase","United States",2015,"Enterprise AI","Document AI","60000000","105000000",400,75,100,170000,152000,"AWS","Transformer","No",200,NULL,"50","No","-45",2023
+"Hyperscience","United States",2014,"Enterprise AI","Document AI","50000000","190000000",400,72,85,165000,148000,"AWS","Transformer","No",150,NULL,"40","No","-55",2023
+"Cognite","Norway",2016,"Enterprise AI","Industrial AI","80000000","329000000",500,78,110,162000,145000,"Azure","Multiple","No",100,NULL,"45","No","-40",2023
+"Cradle","Switzerland",2021,"AI Research","AI for Drug Discovery","15000000","73000000",80,96,30,172000,155000,"AWS","Transformer","No",20,NULL,NULL,"No","-200",2023
+"Recursion Pharmaceuticals","United States",2013,"AI Research","AI for Drug Discovery","50000000","0",700,70,150,165000,148000,"AWS","Multiple","No",10,NULL,"30","No","-120",2023
+"Isomorphic Labs","United Kingdom",2021,"AI Research","AI for Drug Discovery",NULL,NULL,300,100,90,190000,172000,"GCP","Transformer","No",5,NULL,NULL,"No",NULL,2023
+"BenevolentAI","United Kingdom",2013,"AI Research","AI for Drug Discovery","20000000","292000000",300,88,60,158000,140000,"AWS","Multiple","No",5,NULL,"-30","No","-150",2023
+"Tempus AI","United States",2015,"AI Research","AI for Healthcare","600000000","1300000000",2500,65,200,172000,155000,"GCP","Multiple","No",2000,NULL,"40","No","-60",2023
+"Viz.ai","United States",2016,"AI Research","AI for Healthcare","50000000","251000000",400,75,90,165000,148000,"AWS","Multiple","No",1000,NULL,"60","No","-55",2023
+"PathAI","United States",2016,"AI Research","AI for Healthcare","30000000","255000000",300,80,70,168000,150000,"AWS","Multiple","No",50,NULL,"50","No","-90",2023
+"Owkin","France",2016,"AI Research","AI for Healthcare","25000000","304000000",350,85,65,158000,140000,"GCP","Multiple","No",20,NULL,"40","No","-120",2023
+"Insilico Medicine","Hong Kong",2014,"AI Research","AI for Drug Discovery","20000000","400000000",450,88,80,145000,128000,"AWS","Multiple","No",15,NULL,"30","No","-140",2023
+"Abridge","United States",2018,"AI Research","AI for Healthcare","20000000","212500000",200,88,60,172000,155000,"AWS","Transformer","No",100,NULL,"200","No","-150",2023
+"Upstart","United States",2012,"Enterprise AI","AI for Lending","514000000","0",1500,65,180,172000,155000,"AWS","Multiple","No",100,NULL,"-40","No","-15",2023
+"ZestFinance / Zest AI","United States",2009,"Enterprise AI","AI for FinTech","30000000","52000000",200,80,60,168000,150000,"AWS","Multiple","No",15,NULL,"20","No","-30",2023
+"Harvey AI","United States",2022,"Generative AI","AI for Legal","30000000","204000000",150,92,55,195000,175000,"Azure","Transformer","No",200,NULL,NULL,"No","-150",2023
+"Robin AI","United Kingdom",2019,"Generative AI","AI for Legal","10000000","26750000",120,85,35,158000,140000,"AWS","Transformer","No",100,NULL,"100","No","-80",2023
+"Casetext","United States",2013,"Generative AI","AI for Legal","30000000","54300000",150,78,45,162000,145000,"AWS","Transformer","No",10000,NULL,"80","No","-20",2023
+"Ironclad","United States",2014,"Enterprise AI","Contract AI","100000000","333000000",500,72,110,172000,155000,"AWS","Transformer","No",1500,NULL,"30","No","-40",2023
+"Notion AI","United States",2013,"Generative AI","AI Productivity","330000000","343200000",800,55,160,175000,158000,"AWS","Transformer","No",30000000,NULL,"35","No","-5",2023
+"Mem","United States",2020,"Generative AI","AI Note-taking","10000000","23700000",50,90,20,172000,155000,"AWS","Transformer","No",NULL,"1","100","No","-90",2023
+"Glean","United States",2019,"Enterprise AI","AI Enterprise Search","70000000","360000000",500,85,150,185000,165000,"GCP","Transformer","No",500,NULL,"200","No","-50",2023
+"Moveworks","United States",2016,"Enterprise AI","AI IT Helpdesk","100000000","315000000",600,82,140,175000,158000,"AWS","Transformer","No",300,NULL,"40","No","-45",2023
+"Leena AI","India",2018,"Enterprise AI","AI HR Platform","20000000","30000000",300,78,80,98000,88000,"AWS","Transformer","No",400,NULL,"50","No","-40",2023
+"Avaamo","United States",2014,"Enterprise AI","Conversational AI","30000000","37000000",350,75,70,162000,145000,"AWS","Transformer","No",200,NULL,"25","No","-35",2023
+"Kore.ai","United States",2014,"Enterprise AI","Conversational AI","80000000","221000000",1200,75,180,158000,140000,"AWS","Transformer","No",400,NULL,"30","No","-30",2023
+"Nuance (Microsoft)","United States",1992,"Enterprise AI","Speech / Conversational AI","1800000000","0",7000,70,300,172000,155000,"Azure","Transformer","No",10000,NULL,"5","Yes","15",2023
+"Verint","United States",1994,"Enterprise AI","Customer Intelligence AI","1330000000","0",3800,55,250,162000,145000,"AWS","Multiple","No",10000,NULL,"2","Yes","10",2023
+"NICE Systems","Israel",1986,"Enterprise AI","Customer Service AI","2160000000","0",8500,55,380,158000,140000,"AWS","Multiple","No",25000,NULL,"12","Yes","22",2023
+"Twilio Segment","United States",2011,"Enterprise AI","Customer Data AI","1765000000","0",8000,45,420,172000,155000,"AWS","Multiple","No",20000,NULL,"-1","No","-5",2023
+"Salesforce Einstein","United States",1999,"Enterprise AI","CRM AI","34857000000","0",73000,35,2500,185000,165000,"Internal","Multiple","No",150000,NULL,"11","No","-2",2023
+"ServiceNow AI","United States",2004,"Enterprise AI","IT Workflow AI","8971000000","0",22000,45,900,182000,162000,"Internal","Multiple","No",7700,NULL,"25","Yes","26",2023
+"Workday AI","United States",2005,"Enterprise AI","HR / Finance AI","7259000000","0",18800,40,700,178000,158000,"Internal","Multiple","No",10000,NULL,"17","No","-4",2023
+"ZoomInfo","United States",2000,"Enterprise AI","Sales Intelligence AI","1098000000","0",3500,45,350,162000,145000,"AWS","Multiple","No",35000,NULL,"8","Yes","14",2023
+"Gong","United States",2015,"Enterprise AI","Revenue Intelligence AI","300000000","583800000",1500,72,280,178000,160000,"AWS","Multiple","No",4000,NULL,"40","No","-15",2023
+"Clari","United States",2012,"Enterprise AI","Revenue AI","150000000","494900000",700,75,200,172000,155000,"AWS","Multiple","No",1500,NULL,"30","No","-20",2023
+"Highspot","United States",2012,"Enterprise AI","Sales Enablement AI","100000000","644000000",1000,70,200,168000,150000,"AWS","Multiple","No",1000,NULL,"35","No","-30",2023
+"Seismic","United States",2010,"Enterprise AI","Sales Enablement AI","150000000","440000000",1200,68,220,165000,148000,"AWS","Multiple","No",2000,NULL,"20","No","-25",2023
+"Outreach","United States",2014,"Enterprise AI","Sales Engagement AI","230000000","489000000",1200,65,230,168000,150000,"AWS","Multiple","No",6000,NULL,"15","No","-20",2023
+"Aisera","United States",2017,"Enterprise AI","AI Service Management","50000000","90000000",400,78,90,165000,148000,"AWS","Multiple","No",100,NULL,"40","No","-35",2023
+"Observe.AI","United States",2017,"Enterprise AI","Contact Center AI","60000000","213000000",500,78,110,168000,150000,"AWS","Transformer","No",300,NULL,"50","No","-30",2023
+"Balto","United States",2017,"Enterprise AI","Contact Center AI","30000000","52000000",250,75,70,158000,140000,"AWS","Multiple","No",150,NULL,"60","No","-25",2023
+"DeepL","Germany",2009,"AI Tools / Platform","Translation AI","100000000","100000000",900,80,200,145000,128000,"AWS","Transformer","No",100000,NULL,"50","No","-10",2023
+"Grammarly","United States",2009,"AI Tools / Platform","Writing AI","200000000","400000000",1000,75,250,172000,155000,"GCP","Transformer","No",50000,"30","20","No","-5",2023
+"Otter.ai","United States",2016,"AI Tools / Platform","Transcription AI","30000000","20000000",200,80,60,158000,140000,"AWS","Transformer","No",500000,"10","50","No","-15",2023
+"Tome","United States",2020,"Generative AI","AI Presentations","20000000","75000000",150,88,45,168000,150000,"AWS","Transformer","No",1000000,"2","200","No","-80",2023
+"Gamma","United States",2020,"Generative AI","AI Presentations","15000000","12000000",60,90,30,172000,155000,"AWS","Transformer","No",500000,"3","400","No","-40",2023
+"Beautiful.ai","United States",2016,"AI Tools / Platform","AI Presentations","20000000","11500000",120,75,40,158000,140000,"AWS","Multiple","No",1000000,"2","30","No","-20",2023
+"Figma AI","United States",2012,"AI Tools / Platform","Design AI","600000000","333000000",1200,55,300,185000,165000,"AWS","Multiple","No",4000000,NULL,"40","No","-10",2023
+"Canva AI","Australia",2013,"AI Tools / Platform","Design AI","2300000000","572600000",4000,50,500,142000,128000,"AWS","Multiple","No",18000000,"170","35","Yes","20",2023
+"Adobe Firefly","United States",1982,"Big Tech / AI","Creative AI","19408000000","0",29000,40,1200,195000,172000,"AWS","Diffusion","No",500000,NULL,"10","Yes","35",2023
+"Aleph Alpha","Germany",2019,"Generative AI","Sovereign AI / LLM","20000000","500000000",200,92,70,148000,132000,"Internal","Transformer","No",100,NULL,"150","No","-200",2023
+"LightOn","France",2016,"Generative AI","Enterprise LLM","10000000","38000000",80,92,30,142000,128000,"Internal","Transformer","No",50,NULL,"80","No","-100",2023
+"Baidu AI Cloud","China",2000,"Big Tech / AI","AI Platform + Search","21400000000","0",40000,35,2000,105000,95000,"Internal","Transformer","No",200000,NULL,"6","Yes","15",2023
+"Alibaba DAMO","China",1999,"Big Tech / AI","AI Research + Cloud","130350000000","0",220000,20,3000,108000,98000,"Alibaba Cloud","Multiple","Yes",500000,NULL,"2","Yes","12",2023
+"Tencent AI Lab","China",1998,"Big Tech / AI","AI Research + Apps","82690000000","0",105000,20,2500,105000,95000,"Tencent Cloud","Multiple","No",300000,NULL,"10","Yes","18",2023
+"SenseTime","China",2014,"Enterprise AI","Computer Vision AI","575000000","1900000000",5000,85,600,100000,90000,"Internal","Multiple","No",1500,NULL,"4","No","-20",2023
+"Moonshot AI","China",2023,"Generative AI","LLM / Chatbot",NULL,"1000000000",300,97,120,110000,98000,"Internal","Transformer","No",NULL,NULL,NULL,"No",NULL,2023
+"Zhipu AI","China",2019,"Generative AI","LLM / Chatbot",NULL,"341000000",500,95,150,108000,95000,"Internal","Transformer","Yes",1000,NULL,NULL,"No",NULL,2023
+"01.AI","China",2023,"Generative AI","LLM / Chatbot",NULL,"200000000",200,98,80,105000,92000,"Internal","Transformer","Yes",NULL,NULL,NULL,"No",NULL,2023
+"MiniMax","China",2021,"Generative AI","Multi-modal AI",NULL,"600000000",400,96,100,108000,95000,"Internal","Multiple","No",NULL,NULL,NULL,"No",NULL,2023
+"Naver Clova","South Korea",2017,"Enterprise AI","AI Platform",NULL,NULL,1500,70,300,98000,88000,"Internal","Transformer","No",50000,NULL,NULL,"No",NULL,2023
+"Kakao Brain","South Korea",2021,"AI Research","Generative AI Research",NULL,NULL,300,98,100,95000,85000,"Internal","Diffusion","Yes",NULL,NULL,NULL,"No",NULL,2023
+"Samsung AI","South Korea",1969,"Big Tech / AI","On-device AI","244300000000","0",270000,15,3000,100000,90000,"Internal","Multiple","No",200000,NULL,"1","Yes","8",2023
+"LG AI Research","South Korea",2021,"AI Research","AI Research",NULL,NULL,300,99,80,95000,85000,"Internal","Transformer","Yes",NULL,NULL,NULL,"No",NULL,2023
+"TII (UAE)","United Arab Emirates",2020,"AI Research","Sovereign AI",NULL,NULL,400,99,100,125000,112000,"Internal","Transformer","Yes",NULL,NULL,NULL,"No",NULL,2023
+"AI71 (UAE)","United Arab Emirates",2023,"Generative AI","LLM / Chatbot",NULL,NULL,100,99,40,120000,108000,"Internal","Transformer","No",NULL,NULL,NULL,"No",NULL,2023
+"Iambic Therapeutics","United States",2019,"AI Research","AI for Drug Discovery","10000000","100000000",100,90,35,172000,155000,"AWS","Multiple","No",5,NULL,NULL,"No","-200",2023
+"Inceptive","United States",2021,"AI Research","AI for Drug Discovery","5000000","42000000",60,95,25,178000,160000,"GCP","Multiple","No",5,NULL,NULL,"No","-350",2023
+"Relation Therapeutics","United Kingdom",2021,"AI Research","AI for Drug Discovery","5000000","25000000",40,95,20,158000,140000,"GCP","Multiple","No",5,NULL,NULL,"No","-300",2023
+"Waymo","United States",2009,"AI Autonomous Systems","Self-Driving AI",NULL,"11100000000",3500,88,600,210000,185000,"GCP","Multiple","No",NULL,NULL,NULL,"No",NULL,2023
+"Aurora Innovation","United States",2017,"AI Autonomous Systems","Self-Driving AI","10000000","2000000000",2100,85,300,200000,178000,"AWS","Multiple","No",5,NULL,NULL,"No","-800",2023
+"Mobileye","Israel",2014,"AI Autonomous Systems","Driver Assistance AI","2083000000","0",3600,75,400,175000,158000,"Internal","Multiple","No",50,NULL,"12","No","-5",2023
+"comma.ai","United States",2015,"AI Autonomous Systems","Self-Driving AI","10000000","8300000",30,93,15,178000,160000,"Internal","Multiple","Yes",NULL,"50000","20","Yes","25",2023
+"Shield AI","United States",2015,"AI Autonomous Systems","Defense AI","200000000","850000000",750,82,180,190000,170000,"Internal","Multiple","No",5,NULL,"100","No","-30",2023
+"Anduril Industries","United States",2017,"AI Autonomous Systems","Defense AI","500000000","2484000000",2800,70,300,195000,175000,"Internal","Multiple","No",3,NULL,"80","No","-20",2023
+"Figure AI","United States",2022,"AI Autonomous Systems","Humanoid Robotics","5000000","754000000",300,92,120,195000,175000,"Internal","Multiple","No",1,NULL,NULL,"No","-500",2023
+"1X Technologies","Norway",2014,"AI Autonomous Systems","Humanoid Robotics","5000000","125000000",200,88,80,162000,145000,"Internal","Multiple","No",1,NULL,NULL,"No","-400",2023
+"Agility Robotics","United States",2015,"AI Autonomous Systems","Humanoid Robotics","10000000","150000000",250,88,90,188000,168000,"Internal","Multiple","No",2,NULL,NULL,"No","-300",2023
+"Covariant","United States",2017,"AI Autonomous Systems","Robotics AI","30000000","222000000",250,90,80,192000,172000,"Internal","Multiple","No",50,NULL,"60","No","-150",2023
+"Osmo","United States",2021,"AI Research","AI for Science","5000000","60000000",50,96,20,195000,175000,"GCP","Multiple","No",5,NULL,NULL,"No","-400",2023
+"xAI","United States",2023,"Generative AI","LLM / Chatbot",NULL,"6000000000",400,98,120,200000,178000,"Internal","Transformer","No",NULL,NULL,NULL,"No",NULL,2023
+"OpenAI","United States",2015,"Generative AI","LLM / Chatbot","1700000000","11300000000",1500,92,430,195000,172000,"Azure","Transformer","No",2000,"100","250","No","-85",2023
+"Google DeepMind","United Kingdom",2010,"AI Research","Multi-modal AI",NULL,NULL,3000,100,520,215000,190000,"GCP","Transformer","Yes",NULL,NULL,NULL,"No",NULL,2023
